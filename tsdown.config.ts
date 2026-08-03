@@ -4,7 +4,7 @@ export default defineConfig({
   entry: [
     './src/default.ts',
     './src/advanced.ts',
-    './src/minimum.ts',
+    './src/subtle.ts',
     './src/cartoon.ts',
   ],
   platform: 'neutral',

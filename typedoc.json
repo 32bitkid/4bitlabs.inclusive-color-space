@@ -1,0 +1,21 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "plugin": ["typedoc-plugin-mdn-links"],
+  "out": "./docs",
+  "tsconfig": "./tsconfig.json",
+  "entryPoints": [
+    "./src/default.ts",
+    "./src/subtle.ts",
+    "./src/cartoon.ts",
+    "./src/advanced.ts"
+  ],
+  "entryPointStrategy": "resolve",
+  "readme": "./MODULE.md",
+  "sortEntryPoints": false,
+  "markdownItOptions": {
+    "html": true,
+    "linkify": true,
+    "typographer": true
+  },
+  "name": "@4bitlabs/inclusive-color-space"
+}

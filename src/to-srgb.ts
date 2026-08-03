@@ -2,6 +2,12 @@ import type { sRGBTuple } from '@4bitlabs/color-space/srgb';
 import { clamp } from './clamp.js';
 import type { iPCATuple, iTUVTuple } from './types.js';
 
+/**
+ * Convert a TUV color-space tuple into sRGB color-space tuple.
+ *
+ * @param tuvTuple The source TUV tuple to convert.
+ * @returns An equivalent color in the sRGB color-space.
+ */
 export function toSRGB([, t, u, v, alpha]: iTUVTuple): sRGBTuple {
   const pca: iPCATuple = [
     'inclusive-PCA',
