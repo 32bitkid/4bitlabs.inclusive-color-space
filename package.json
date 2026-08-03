@@ -32,6 +32,10 @@
     "./minimum": {
       "types": "./dist/minimum.d.ts",
       "import": "./dist/minimum.js"
+    },
+    "./cartoon": {
+      "types": "./dist/cartoon.d.ts",
+      "import": "./dist/cartoon.js"
     }
   },
   "files": [
@@ -40,6 +44,7 @@
   "scripts": {
     "build": "tsdown",
     "clean:wipe": "rimraf ./dist",
+    "format:fix": "biome check --write",
     "prepublishOnly": "npm run build",
     "test": "vitest run",
     "test:dev": "vitest"

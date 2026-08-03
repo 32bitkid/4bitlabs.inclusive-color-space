@@ -1,5 +1,17 @@
 # @4bitlabs/inclusive-color-space
 
+[![License][license]][npm]
+[![NPM Version][version]][npm]
+[![NPM Downloads][dl]][npm]
+[![Ko-fi][kofibadge]][kofi]
+
+[npm]: https://www.npmjs.com/package/@4bitlabs/inclusive-color-space
+[version]: https://img.shields.io/npm/v/%404bitlabs%2Finclusive-color-space
+[license]: https://img.shields.io/npm/l/%404bitlabs%2Finclusive-color-space
+[dl]: https://img.shields.io/npm/dy/%404bitlabs%2Finclusive-color-space
+[kofibadge]: https://shields.io/badge/ko--fi-donate-ff5f5f?logo=ko-fi&style=for-the-badgeKo-fi
+[kofi]: https://ko-fi.com/thirty-two
+
 Adapted from [https://toneyalexander.github.io/inclusive-color-space][link] with a few changes:
 
 ```ts
