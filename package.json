@@ -9,7 +9,16 @@
     "procgen",
     "inclusive-color-space"
   ],
+  "homepage": "https://github.com/32bitkid/4bitlabs.inclusive-color-space/",
+  "bugs": {
+    "url": "https://github.com/32bitkid/4bitlabs.inclusive-color-space/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/32bitkid/4bitlabs.inclusive-color-space.git"
+  },
   "license": "ISC",
+  "author": "J. Holmes <j@holmes.codes>",
   "type": "module",
   "exports": {
     ".": {
