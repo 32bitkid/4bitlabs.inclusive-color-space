@@ -39,18 +39,18 @@ import skintone from '@4bitlabs/inclusive-color-space';
 const skinColor = skintone(0, 0, 0); // '#be7c50'
 ```
 
-<div style="width: 5rem; height: 5rem; background-color: #be7c50"></div>
+<svg width="5rem" height="5rem" ><rect width="5rem" height="5rem" fill="#be7c50"></svg>
 
 ## Variations
 
-| Aspect       | Arguments              |                                                                              |
-|--------------|------------------------|:----------------------------------------------------------------------------:|
-| Tanner       | `skinTones(-75, 0, 0)` | <div style="width: 2.5rem; height: 2.5rem; background-color: #6b3523"></div> |
-| Fairer       | `skinTones(75, 0, 0)`  | <div style="width: 2.5rem; height: 2.5rem; background-color: #e8c5ae"></div> |
-| &minus;Blush | `skinTones(0, -75, 0)` | <div style="width: 2.5rem; height: 2.5rem; background-color: #b98849"></div> |
-| +Blush       | `skinTones(0, 75, 0)`  | <div style="width: 2.5rem; height: 2.5rem; background-color: #c37057"></div> |
-| Cooler       | `skinTones(0, 0, -75)` | <div style="width: 2.5rem; height: 2.5rem; background-color: #ac7d66"></div> |
-| Warmer       | `skinTones(0, 0, 75)`  | <div style="width: 2.5rem; height: 2.5rem; background-color: #d17b3a"></div> |
+| Aspect       | Arguments              |           |                                                                                                 |
+|--------------|------------------------|:----------|------------------------------------------------------------------------------------------------:|
+| Tanner       | `skinTones(-75, 0, 0)` | `#6b3523` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#6b3523"></svg> |
+| Fairer       | `skinTones(75, 0, 0)`  | `#e8c5ae` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#e8c5ae"></svg> |
+| &minus;Blush | `skinTones(0, -75, 0)` | `#b98849` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#b98849"></svg> |
+| +Blush       | `skinTones(0, 75, 0)`  | `#c37057` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#c37057"></svg> |
+| Cooler       | `skinTones(0, 0, -75)` | `#ac7d66` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#ac7d66"></svg> |
+| Warmer       | `skinTones(0, 0, 75)`  | `#d17b3a` | <svg width="2.5rem" height="2.5rem" ><rect width="2.5rem" height="2.5rem" fill="#d17b3a"></svg> |
 
 > [!warning] 
 > These values _do not_ directly map to the original implementation; namely `blush` is inverted from the `U` variable of 
